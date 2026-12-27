@@ -18,7 +18,7 @@ La IA hace páginas y volantes parecidos porque nadie le dice qué hace distinto
 <picture><source media="(max-width: 600px)" srcset="arte/diseno-con-tu-marca-instala-cel.webp"><img src="arte/diseno-con-tu-marca-instala.webp" width="100%" alt="Tres pasos: descarga el ZIP, prende Code execution and file creation y súbela en Plugins, Add, Upload plugin."></picture>
 
 1. [Descarga el ZIP](https://github.com/Comunidad-OPR/diseno-con-tu-marca/releases/latest/download/diseno-con-tu-marca.zip) y no lo descomprimas.
-2. Entra a [claude.ai](https://claude.ai) desde tu computadora. En **Settings > Capabilities**, prende **Code execution and file creation**.
+2. Entra a [claude.ai](https://claude.ai) desde tu computadora. En **Settings > Capabilities**, prende **Code execution and file creation** (en algunas cuentas se llama **Create and edit files**).
 3. Abre **Plugins > Add > Upload plugin** y sube el ZIP. Si tu menú dice **Customize**, entra a **Skills**, toca **+**, **Create skill** y **Upload a skill**.
 
 Luego abre un chat, sube tu logo o una foto, y escribe:
