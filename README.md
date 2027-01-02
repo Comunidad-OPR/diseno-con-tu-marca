@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px)" srcset="arte/diseno-con-tu-marca-portada-cel.webp"><img src="arte/diseno-con-tu-marca-portada.webp" width="100%" alt="Diseño con tu marca, skill gratis de OPR. Tres propuestas para una vulcanizadora de ejemplo, en amarillo, negro y blanco."></picture>
+<picture><source media="(max-width: 600px)" srcset="arte/diseno-con-tu-marca-portada-cel.webp"><img src="arte/diseno-con-tu-marca-portada.webp" width="100%" alt="Diseño con tu marca, skill gratis de OPR. Tres propuestas para una vulcanizadora de ejemplo, en amarillo, en negro y en crema con rojo."></picture>
 
 <p align="center">
   <a href="https://github.com/Comunidad-OPR/diseno-con-tu-marca/releases/latest/download/diseno-con-tu-marca.zip"><img src="arte/boton-descargar.webp" height="52" alt="Descargar gratis"></a>
@@ -43,7 +43,7 @@ La probamos así en el plan Go el 26 de diciembre de 2026 y funcionó.
 
 La pieza en el formato donde la vas a usar, y tres renglones: qué camino tomó, qué datos faltan y qué mejoraría con otra foto.
 
-El volante amarillo de arriba lo hizo así, con una frase, dos colores y dos precios de un negocio inventado. [Míralo en grande](ejemplos/volante-de-ejemplo.png).
+El volante amarillo de arriba lo hizo así, con los datos de un negocio inventado, dos colores y dos precios. [Míralo en grande](ejemplos/volante-de-ejemplo.png).
 
 ## Cómo trabaja
 
