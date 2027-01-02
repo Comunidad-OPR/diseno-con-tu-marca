@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px)" srcset="arte/diseno-con-tu-marca-portada-cel.webp"><img src="arte/diseno-con-tu-marca-portada.webp" width="100%" alt="Diseño con tu marca, skill gratis de OPR. Tres propuestas para una vulcanizadora de ejemplo, en amarillo, en negro y en crema con rojo."></picture>
+<picture><source media="(max-width: 600px)" srcset="arte/diseno-con-tu-marca-portada-cel.webp"><img src="arte/diseno-con-tu-marca-portada.webp" width="100%" alt="Diseño con tu marca, skill gratis de OPR. Volantes, tarjetas y páginas de manual de marca de negocios inventados."></picture>
 
 <p align="center">
   <a href="https://github.com/Comunidad-OPR/diseno-con-tu-marca/releases/latest/download/diseno-con-tu-marca.zip"><img src="arte/boton-descargar.webp" height="52" alt="Descargar gratis"></a>
@@ -11,7 +11,7 @@
 
 La IA hace páginas y volantes parecidos porque nadie le dice qué hace distinto a tu negocio, así que rellena con lo que le pondría a cualquiera: degradado morado, tres tarjetas iguales y la palabra calidad. Esta skill primero busca lo que solo tienes tú.
 
-<picture><source media="(max-width: 600px)" srcset="arte/diseno-con-tu-marca-que-hace-cel.webp"><img src="arte/diseno-con-tu-marca-que-hace.webp" width="100%" alt="A la izquierda, un volante morado con la frase calidad y servicio. A la derecha, uno amarillo y negro con el precio de la ponchadura en grande."></picture>
+<picture><source media="(max-width: 600px)" srcset="arte/diseno-con-tu-marca-que-hace-cel.webp"><img src="arte/diseno-con-tu-marca-que-hace.webp" width="100%" alt="A la izquierda, un volante morado con la frase calidad y servicio. A la derecha, el de una constructora inventada, con dos trabajadoras y el mensaje Tu casa, bien hecha."></picture>
 
 ## Instálala en Claude
 
@@ -43,15 +43,15 @@ La probamos así en el plan Go el 26 de diciembre de 2026 y funcionó.
 
 La pieza en el formato donde la vas a usar, y tres renglones: qué camino tomó, qué datos faltan y qué mejoraría con otra foto.
 
-El volante amarillo de arriba lo hizo así, con los datos de un negocio inventado, dos colores y dos precios. [Míralo en grande](ejemplos/volante-de-ejemplo.png).
+El volante de la constructora es de un negocio inventado y está hecho con el método de la skill y fotos de banco de Pexels. El tuyo sale con tus fotos y tus datos. [Míralo en grande](ejemplos/volante-de-ejemplo.png).
 
 ## Logotipo y manual de marca
 
-También hace logotipos desde cero y arma el manual para que todo se vea igual. Estos son ejemplos de negocios inventados; el tuyo sale de tus respuestas y no de una plantilla.
+También propone logotipos y arma el manual para que todo se vea igual. Estos son ejemplos de negocios inventados. El manual usa un orden fijo para que no falte nada; el logo, los colores, la letra y las fotos salen de tu negocio. El manual en láminas como el de abajo necesita fotos de tu negocio; sin ellas se entrega uno de una página.
 
-![Seis logotipos de ejemplo, cada uno sacado del oficio del negocio: taquería, tortillería, ferretería, lavandería, vulcanizadora y veterinaria.](ejemplos/logotipos-de-ejemplo.png)
+![Nueve logotipos de letras de ejemplo: cerámica, veterinaria, café, carpintería, repostería, cabañas, flores, boutique y arquitectos.](ejemplos/logotipos-de-ejemplo.png)
 
-![Manual de marca de ejemplo de una vulcanizadora inventada: logotipo, colores con sus códigos, letra, frases y tres volantes.](ejemplos/manual-de-marca-de-ejemplo.png)
+![Manual de marca de ejemplo de una constructora inventada: logotipo, colores, usos incorrectos, letra, fotografía, uniforme, lona y tarjetas.](ejemplos/manual-de-marca-de-ejemplo.png)
 
 ## Cómo trabaja
 
@@ -98,7 +98,7 @@ Usa diseno-con-tu-marca y déjame un archivo con mis colores y mis letras para l
 - **No inventa tus datos.** Si falta el teléfono, te lo dice y no lo pone.
 - **No hace pasar una foto de IA por tu producto.** Tu cliente espera recibir lo que vio.
 - **No copia el diseño de otra marca.** Puede tomar una idea general y hacerla con lo tuyo.
-- **No sustituye a un diseñador** cuando necesitas una marca completa desde cero.
+- **No sustituye a un diseñador** cuando la marca es grande o se va a registrar: para eso contrata a una persona y revisa que el nombre y el logo estén libres.
 
 No la hemos probado en una cuenta gratis de Claude. Usa lo que Claude dice que viene en ese plan.
 
