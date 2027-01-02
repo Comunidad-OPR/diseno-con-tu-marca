@@ -49,7 +49,7 @@ El volante amarillo de arriba lo hizo así, con los datos de un negocio inventad
 
 También hace logotipos desde cero y arma el manual para que todo se vea igual. Estos son ejemplos de negocios inventados; el tuyo sale de tus respuestas y no de una plantilla.
 
-![Seis logotipos de ejemplo, cada uno con una idea distinta: monogramas, sello, letra manuscrita y símbolo con nombre.](ejemplos/logotipos-de-ejemplo.png)
+![Seis logotipos de ejemplo, cada uno sacado del oficio del negocio: taquería, tortillería, ferretería, lavandería, vulcanizadora y veterinaria.](ejemplos/logotipos-de-ejemplo.png)
 
 ![Manual de marca de ejemplo de una vulcanizadora inventada: logotipo, colores con sus códigos, letra, frases y tres volantes.](ejemplos/manual-de-marca-de-ejemplo.png)
 
