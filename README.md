@@ -1,11 +1,12 @@
 <picture><source media="(max-width: 600px)" srcset="arte/diseno-con-tu-marca-portada-cel.webp"><img src="arte/diseno-con-tu-marca-portada.webp" width="100%" alt="Diseño con tu marca, skill gratis de OPR. Volantes, tarjetas y páginas de manual de marca de negocios inventados."></picture>
 
 <p align="center">
-  <a href="https://github.com/Comunidad-OPR/diseno-con-tu-marca/releases/latest/download/diseno-con-tu-marca.zip"><img src="arte/boton-descargar.webp" height="52" alt="Descargar gratis"></a>
-  <a href="#úsala-en-chatgpt"><img src="arte/boton-copiar.webp" height="52" alt="Usarla en ChatGPT"></a>
+  <a href="#instálala-en-claude"><img src="arte/boton-descargar.webp" height="52" alt="Instalar en Claude"></a>
+  <a href="#úsala-en-chatgpt"><img src="arte/boton-copiar.webp" height="52" alt="Usar en ChatGPT"></a>
 </p>
 
-<p align="center">Para descargarla no necesitas cuenta de GitHub ni saber programar.</p>
+<p align="center">Gratis. No necesitas cuenta de GitHub ni saber programar.</p>
+<p align="center"><sub>Proyecto independiente de OPR Solutions. No está afiliado a Anthropic ni a OpenAI, ni respaldado por ellos.</sub></p>
 
 **Le das tus colores, tus fotos y tus precios, te propone tres caminos distintos y arma el que escojas, sin que se vea hecho por cualquier IA.**
 
@@ -31,7 +32,7 @@ Ayuda mucho una foto tuya, aunque sea de celular, y los datos exactos: precios, 
 
 ## Úsala en ChatGPT
 
-Ahí no se instala. Sube el ZIP a un chat nuevo y escribe:
+Ahí no se instala. [Descarga el ZIP](https://github.com/Comunidad-OPR/diseno-con-tu-marca/releases/latest/download/diseno-con-tu-marca.zip), súbelo a un chat nuevo y escribe:
 
 ```
 Abre este ZIP, lee SKILL.md y sigue sus instrucciones. Hazme un volante para Instagram con mis precios.
