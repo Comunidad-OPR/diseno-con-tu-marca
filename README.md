@@ -45,6 +45,14 @@ La pieza en el formato donde la vas a usar, y tres renglones: qué camino tomó,
 
 El volante amarillo de arriba lo hizo así, con los datos de un negocio inventado, dos colores y dos precios. [Míralo en grande](ejemplos/volante-de-ejemplo.png).
 
+## Logotipo y manual de marca
+
+También hace logotipos desde cero y arma el manual para que todo se vea igual. Estos son ejemplos de negocios inventados; el tuyo sale de tus respuestas y no de una plantilla.
+
+![Seis logotipos de ejemplo, cada uno con una idea distinta: monogramas, sello, letra manuscrita y símbolo con nombre.](ejemplos/logotipos-de-ejemplo.png)
+
+![Manual de marca de ejemplo de una vulcanizadora inventada: logotipo, colores con sus códigos, letra, frases y tres volantes.](ejemplos/manual-de-marca-de-ejemplo.png)
+
 ## Cómo trabaja
 
 <picture><source media="(max-width: 600px)" srcset="arte/diseno-con-tu-marca-decide-cel.webp"><img src="arte/diseno-con-tu-marca-decide.webp" width="100%" alt="Una sola cosa grande por pieza, tus colores medidos para que se lean, y si falta un dato te lo pide."></picture>
